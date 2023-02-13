@@ -1,5 +1,8 @@
 ## My Notes
 
-Overview of Internationalization ([YouTube](https://youtu.be/wMMMyZL0lwY))
+### Overview of Internationalization ([YouTube](https://youtu.be/wMMMyZL0lwY))
 
-* https://www.w3.org/TR/i18n-glossary
+**Internationalization**
+> The design and development of a product that is enabled for target audiences that vary in culture, region, or language. Internationalization is sometimes abbreviated i18n because there are eighteen letters between the "I" and the "N" in the English word.
+
+Source: https://www.w3.org/TR/i18n-glossary/#i
