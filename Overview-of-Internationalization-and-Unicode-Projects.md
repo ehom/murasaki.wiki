@@ -13,5 +13,12 @@ Source: https://www.w3.org/TR/i18n-glossary/#i
 
 Internationalization -- 3 pillars
 * Character and Encoding Support
+  * Unicode: the Universal Character Set
+  * Supporting all Modern written languages
 * Enabling
+  * Sorting English and non-English Text (`Intl.Collaborator`)
+  * Using i18n APIs that are locale-aware
+  * Unicode Locale Identifiers (`en`-`US`)
+  * Date (locale neutral format: e.g., UTC) -> i18n API -> Locale Data
+  * Locale comes from the Customer
 * Externalization
