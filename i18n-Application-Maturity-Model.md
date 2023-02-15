@@ -2,10 +2,10 @@
 
 This page lists out the stages that an app should go through to become an internationalized MVP (minimal viable product).
 
-|column 1|column 2|
+|||
 |--------|--------|
-|key| value|
-
+|Stage 0: Architecture | Stage 1: Minimal i18n Support |
+|Stage 2: Advance Linguistic Support | Stage 3: Complex Language Support |
 
 ### Enabling the Architecture
 
