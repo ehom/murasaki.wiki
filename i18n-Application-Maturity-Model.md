@@ -1,6 +1,6 @@
 ## i18n Application Maturity Model
 
-This page lists out the stages that an app should go through to become an internationalized MVP (minimal viable product).
+This page spells out the stages that an app should go through to become an internationalized MVP (minimal viable product).
 
 |||
 |--------|--------|
