@@ -10,8 +10,8 @@ This page spells out the stages that an app should go through to become an inter
 ### Level 0: Enabling the Architecture
 
 * Unicode
-  * Transmitted and Receive in UTF-8
-  * Make sure you transmitted with char encoding information
+  * Transmit and Receive in UTF-8
+  * Make sure you transmit with char encoding information
   * When receiving data, check for char encoding information
   * It's possible that the external system your app is communicating might not be transmitting in UTF-8. If that is the case, you will have to decode it (converting to UTF-8). See [iconv](https://en.wikipedia.org/wiki/Iconv).
   * Storage &mdash; save text data in UTF-8. Database encoding should be UTF-8.
@@ -30,3 +30,9 @@ The i18n service for the Frontend (UI) could be one of the following:
   * NodeJS Intl
 
 Also, it will need a way to resolve incoming locale usually originating from the current user.
+
+### Level 2: Advance Linguistic Support
+* Text Sorting (run time)
+* Plural Rules
+* Gender
+* Relative Date/Time Support
