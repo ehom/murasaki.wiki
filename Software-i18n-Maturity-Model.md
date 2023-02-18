@@ -9,6 +9,14 @@ This page shows what each maturity level entails to become an internationalized 
 
 ### Level 1: Minimal (i18n) support for all products
 
+✔️ Character Set Encoding
+
+✔️ Canonical Data Representation
+
+✔️ Externalization of Localizable Content
+
+
+
 * Unicode
   * Transmit and Receive in UTF-8
   * Make sure you transmit with char encoding information
@@ -16,6 +24,8 @@ This page shows what each maturity level entails to become an internationalized 
   * It's possible that the external system your app is communicating might not be transmitting in UTF-8. If that is the case, you will have to decode it (converting to UTF-8). See [iconv](https://en.wikipedia.org/wiki/Iconv).
   * Storage &mdash; save text data in UTF-8. Database encoding should be UTF-8.
   * When retrieving from a database, if database being retrieved is not in UTF-8 encoding, the app will need to convert to UTF-8.
+
+
 
 ### Level 2: Minimal support for all global products
 
