@@ -4,10 +4,10 @@ This page spells out the stages that an app should go through to become an inter
 
 |||
 |--------|--------|
-|Stage 0: Architecture | Stage 1: Minimal i18n Support |
-|Stage 2: Advance Linguistic Support | Stage 3: Complex Language Support |
+|Level 0: Architecture | Level 1: Minimal i18n Support |
+|Level 2: Advance Linguistic Support | Level 3: Complex Language Support |
 
-### Enabling the Architecture
+### Level 0: Enabling the Architecture
 
 * Unicode
   * Transmitted and Receive in UTF-8
@@ -17,7 +17,7 @@ This page spells out the stages that an app should go through to become an inter
   * Storage &mdash; save text data in UTF-8. Database encoding should be UTF-8.
   * When retrieving from a database, if database being retrieved is not in UTF-8 encoding, the app will need to convert to UTF-8.
 
-### Enabling the Application
+### Level 1: Enabling the Application
 
 Your application will need to have access to an i18n Service which will provide:
   * date/time formatting
