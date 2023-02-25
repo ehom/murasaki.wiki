@@ -1,2 +1,2 @@
 - i18n App Maturity Model
-- Playbook
+- [Playbook](https://github.com/ehom/murasaki/wiki/i18n-Playbook)
