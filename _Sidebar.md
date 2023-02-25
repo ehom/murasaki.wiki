@@ -1,2 +1,2 @@
-- i18n App Maturity Model
+- [Sofware i18n Maturity Model](https://github.com/ehom/murasaki/wiki/Software-i18n-Maturity-Model)
 - [Playbook](https://github.com/ehom/murasaki/wiki/i18n-Playbook)
