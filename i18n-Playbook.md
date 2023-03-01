@@ -7,3 +7,5 @@ However, when the number of countries in your selection pushes the limit of a dr
 * https://www.3m.com/3M/en_US/select-location/
 * https://www.churchofjesuschrist.org/countries
 * https://www.sanofi.com/en/directory
+* https://tinder.com/
+  * click language
