@@ -11,3 +11,4 @@ However, when the number of countries in your selection pushes the limit of a dr
 * https://www.philips.com/c-cs/global-country-selector.html
 * https://tinder.com/
   * click language
+* https://www.nestle.com/#
