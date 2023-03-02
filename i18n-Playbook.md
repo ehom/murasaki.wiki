@@ -14,6 +14,7 @@ However, when the number of countries in your selection pushes the limit of a dr
 * https://www.apple.com/choose-country-region/
 * https://www.nivea.com/
 * https://global.canon/en/support/
+* https://www.dhl.com/us-en/home/location-selector.html
 
 * https://tinder.com/
   * click language
@@ -24,6 +25,7 @@ However, when the number of countries in your selection pushes the limit of a dr
   * Uses flags
 * https://kpmg.com/xx/en/home.html
 * https://www.pfizer.com/
+* https://open.spotify.com/?
 
 Uses Dropdown Menu
 * https://usa.visa.com/home2.html
