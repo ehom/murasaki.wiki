@@ -12,3 +12,5 @@ However, when the number of countries in your selection pushes the limit of a dr
 * https://tinder.com/
   * click language
 * https://www.nestle.com/#
+* https://www.airbnb.com/
+* https://www.adobe.com/#languageNavigation
